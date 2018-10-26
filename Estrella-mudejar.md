@@ -38,13 +38,14 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 ### Modelado en BlocksCAD
 
-| Paso                                             | Código                                 | Renderizado                              |
-| ------------------------------------------------ | -------------------------------------- | ---------------------------------------- |
-| Insertamos un cubo de 10x10x5 centrado en origen | <img src="./img/cubo.png" width="80%"> | <img src="./img/r_cubo.png" width="80%"> |
-|                                                  |                                        |                                          |
-|                                                  |                                        |                                          |
-|                                                  |                                        |                                          |
-|                                                  |                                        |                                          |
+| Paso                                             | Código                                   | Renderizado                                |
+| ------------------------------------------------ | ---------------------------------------- | ------------------------------------------ |
+| Insertamos un cubo de 10x10x5 centrado en origen | <img src="./img/cubo.png" width="80%">   | <img src="./img/r_cubo.png" width="80%">   |
+| Insertamos otro igual pero girado                | <img src="./img/cubo45.png" width="80%"> | <img src="./img/r_cubo45.png" width="80%"> |
+|                                                  |                                          |                                            |
+|                                                  |                                          |                                            |
+|                                                  |                                          |                                            |
+|                                                  |                                          |                                            |
 
 
 
