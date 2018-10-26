@@ -38,11 +38,11 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 ### Modelado en BlocksCAD
 
-| Paso                                                 | Código                                   | Renderizado                                |
-| ---------------------------------------------------- | ---------------------------------------- | ------------------------------------------ |
-| Insertamos un cubo de 10x10x5 centrado en origen     | <img src="./img/cubo.png" width="80%">   | <img src="./img/r_cubo.png" width="80%">   |
-| Insertamos otro igual pero girado                    | <img src="./img/cubo45.png" width="80%"> | <img src="./img/r_cubo45.png" width="80%"> |
-| Juntamos los dos objetos para formar un único objeto | <img src="./img/est1.png" width="80%">   | <img src="./img/r_est1.png" width="80%">   |
+| Paso                                                         | Código                                   | Renderizado                                |
+| ------------------------------------------------------------ | ---------------------------------------- | ------------------------------------------ |
+| Insertamos un cubo de 10x10x5 centrado en origen             | <img src="./img/cubo.png" width="90%">   | <img src="./img/r_cubo.png" width="60%">   |
+| Insertamos otro igual pero girado 45º sobre el plano XY (girar el eje Z) | <img src="./img/cubo45.png" width="90%"> | <img src="./img/r_cubo45.png" width="60%"> |
+| Juntamos los dos objetos para formar un único objeto         | <img src="./img/est1.png" width="90%">   | <img src="./img/r_est1.png" width="90%">   |
 
 
 
