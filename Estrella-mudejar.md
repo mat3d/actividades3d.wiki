@@ -29,13 +29,22 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 ### Respuestas a las preguntas
 
 * La apotema es la mitad del lado. <img src="./img/apotema_cuadrado.png" width="80%">
+
 * Sí, siempre va a haber relación. La respuesta  está en la semejanza de triángulos rectángulos y nos permitirá calcular bien el radio, la apotema o el lado del polígono regular siempre que nos den uno de ellos. 
+
 * Las razones trigonométricas de un ángulo agudo expresan la razón (relación) que hay entre los lados de cualquier triángulo rectángulo determinado por dicho ángulo (independientemente de la longitud de cualquiera de sus lados) :
-* 
+
+      
 
 ### Modelado en BlocksCAD
 
-
+| Paso                                             | Código                                 | Renderizado                              |
+| ------------------------------------------------ | -------------------------------------- | ---------------------------------------- |
+| Insertamos un cubo de 10x10x5 centrado en origen | <img src="./img/cubo.png" width="80%"> | <img src="./img/r_cubo.png" width="80%"> |
+|                                                  |                                        |                                          |
+|                                                  |                                        |                                          |
+|                                                  |                                        |                                          |
+|                                                  |                                        |                                          |
 
 
 
