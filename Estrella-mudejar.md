@@ -34,7 +34,7 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 * Las razones trigonométricas de un ángulo agudo expresan la razón (relación) que hay entre los lados de cualquier triángulo rectángulo determinado por dicho ángulo (independientemente de la longitud de cualquiera de sus lados) :
 
-      
+  ​    
 
 ### Modelado en BlocksCAD
 
@@ -46,9 +46,29 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 
 
+## Actividad 2: "Estrella mudéjar" sobre un hexágono regular
+
+Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se propone realizar una especie de estrella mudejar modificada a partir de un hexágono regular:
 
 
 
+TO_DO
 
 
 
+## Actividad 3: "Estrella mudéjar" paramétrica
+
+Igual la estrella anterior no te gusta mucho, y además con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. Modifica el código anterior para que lo haga a partir de esos datos pasados como parámetros (léase bloques "variables"). Además quedará más bonita con un hueco en el interior con el grosor que se le pase por parámetro. 
+
+El resultado tiene que ser algo así:
+
+<img src="./img/estpar.png" width="60%">
+
+## Enlaces
+
+Aquí tienes unas posibles soluciones, pero **no las mires** hasta que la hayas hecho tú. ¡Si no, no tiene gracia! :
+
+- [Estrella mudéjar sencilla](https://www.blockscad3d.com/community/projects/266387)
+- [Estrella "mudéjar" paramétrica](https://www.blockscad3d.com/community/projects/267149)
+
+ 
