@@ -59,6 +59,7 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 * Al aumentar el número de lados, el polígono se va acercando a un círculo como se puede ver en la siguiente animación:
 <img src="./img/lim_circulo.gif" width="60%">
+
 * BlocksCAD interpreta los cilindros de esta manera, como un prisma de base regular con un número de lados elevado. Podemos generar un prisma de base regular modificando el número de lados asociado a un cilindro:
 * 
   
