@@ -58,12 +58,15 @@ TO_DO
 
 ## Actividad 3: "Estrella mudéjar" del número de lados que queramos 
 
-Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. 
+Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. Para ello tendrás que modificar el código para que reciba el número de lados como un parámetro (léase variable)
 
 
 ## Actividad 4: "Estrella mudéjar" paramétrica con puntas diferentes
 
-Modifica el código anterior para que lo haga a partir de esos datos pasados como parámetros (léase bloques "variables"). Además quedará más bonita con un hueco en el interior con el grosor que se le pase por parámetro. 
+Vamos a añadir un poco de complejidad al programa. En las estrellas anteriores todas las puntas son iguales. Ahora en lugar de que la mitad de las puntas las genere el prisma poligonal girado se pide que sean la los generados por un cuadrado con la diagonal superpuesta sobre la arista (el lado del cuadrado que sea 1/3 de la arista).
+
+
+Además quedará más bonita con un hueco en el interior con el grosor que se le pase por parámetro. 
 
 El resultado tiene que ser algo así:
 
