@@ -99,7 +99,7 @@ El resultado tiene que ser algo así:
 
 ## Enlaces
 
-Aquí tienes unas posibles soluciones, pero **no las mires** hasta que la hayas hecho tú. ¡Si no, no tiene gracia! :
+Aquí tienes unas posibles soluciones, pero **no las mires** hasta que lo hayas hecho tú. ¡Si no, no tiene gracia! :
 
 - [Estrella mudéjar sencilla](https://www.blockscad3d.com/community/projects/266387)
 - [Estrella "mudejar" hexagonal](https://www.blockscad3d.com/community/projects/272240)
