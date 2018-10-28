@@ -55,7 +55,7 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 ### Cuestiones previas: 
 
 * ¿Hacía qué objeto tiende un polígono regular cuando aumentamos el número de lados al polígono?
-* ¿Cuánto tiene que girar el prisma hexágonal superpuesto para generar las puntas en mitad de las aristas del prisma original?
+* ¿Cuánto tiene que girar el prisma hexágonal superpuesto para generar las puntas en mitad de las aristas del prisma original?¿Puedes dar una fórmula general que vaya en función del número de lados y que por tanto sirva para el cuadrado o el hexaǵono?
 
 ### Consideraciones a las cuestiones
 
@@ -70,12 +70,14 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 * Podemos generar un prisma de base regular modificando el número de lados asociado a un cilindro con el bloque <img src="./img/bloque_aristas.png" width="10%">:
   <img src="./img/cilindro_nlados.png" width="100%">
 
-* 
+* La rotación que hay que hacer es la mitad del ángulo central: $$\frac{180}{nlados}$$
+
+  
 
 
 
 
-## Actividad 3: "Estrella mudéjar" del número de lados que queramos 
+## Actividad 3: "Estrella mudéjar" del número de lados que queramos con hueco 
 
 Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. Para ello tendrás que modificar el código para que reciba el número de lados como un parámetro (léase variable)
 
@@ -100,6 +102,7 @@ El resultado tiene que ser algo así:
 Aquí tienes unas posibles soluciones, pero **no las mires** hasta que la hayas hecho tú. ¡Si no, no tiene gracia! :
 
 - [Estrella mudéjar sencilla](https://www.blockscad3d.com/community/projects/266387)
+- [Estrella "mudejar" hexagonal](https://www.blockscad3d.com/community/projects/272240)
 - [Estrella "mudéjar" paramétrica](https://www.blockscad3d.com/community/projects/267149)
 
  
