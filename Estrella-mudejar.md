@@ -63,7 +63,11 @@ Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se ge
 
 ## Actividad 4: "Estrella mudéjar" paramétrica con puntas diferentes
 
-Vamos a añadir un poco de complejidad al programa. En las estrellas anteriores todas las puntas son iguales. Ahora en lugar de que la mitad de las puntas las genere el prisma poligonal girado se pide que sean la los generados por un cuadrado con la diagonal superpuesta sobre la arista (el lado del cuadrado que sea 1/3 de la arista).
+Vamos a añadir un poco de complejidad al programa. En las estrellas anteriores todas las puntas son iguales. Ahora en lugar de que la mitad de las puntas las genere el prisma poligonal girado se pide que sean los generados por un prisma cuadrado con la diagonal superpuesta sobre la arista (el lado del cuadrado que sea 1/3 de la arista).
+
+Como una imagen vale más que mil palabras:
+
+<img src="./img/hex_cuad.png" width="60%">
 
 
 Además quedará más bonita con un hueco en el interior con el grosor que se le pase por parámetro. 
