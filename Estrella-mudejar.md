@@ -14,7 +14,7 @@ Es una estrella de ocho puntas y aparece al superponer los centros de dos cuadra
 
 En Aragón resulta un ornamento muy característico del mudéjar, y en concreto del turolense. Tal es su relevancia que para hacer alusión a la Autovía Mudejar el escultor zaragozano Julio Tapia realizó una obra con dicha estrella. Podéis verla cuando vayáis por la Autovía o si no os queréis mover en este [enlace](https://www.esculturaurbanaaragon.com.es/psingra2.htm).
 
-Desde un punto de vista matemático, su modelado en 3d nos va a permitir trabajar conceptos como la intersección de conjuntos, traslaciones, rotaciones, ángulo central, apotemas, radios y relaciones entre los lados de un triángulo rectángulo (trigonometría).
+Desde un punto de vista matemático, su modelado en 3d nos va a permitir trabajar conceptos como la diferencia de conjuntos, traslaciones, rotaciones, ángulo central, apotemas, radios y relaciones entre los lados de un triángulo rectángulo (trigonometría).
 
 ## Actividad inicial guiada: Estrella mudéjar sencilla
 
@@ -48,7 +48,7 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 ## Actividad 2: "Estrella mudéjar" sobre un hexágono regular
 
-Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se propone realizar una especie de estrella mudejar modificada a partir de un hexágono regular:
+Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se propone realizar una especie de estrella mudejar modificada a partir de un hexágono regular de radio y altura que quieras. La figura a modelar debería quedar algo así:
 
 <img src="./img/est_hex.png" width="60%">
 
@@ -61,7 +61,7 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 * Al aumentar el número de lados, el polígono se va acercando a un círculo como se puede ver en la siguiente animación:
 
-  
+
 
   <img src="./img/lim_circulo.gif" width="60%">
 
@@ -72,17 +72,42 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 * La rotación que hay que hacer es la mitad del ángulo central: $$\frac{180}{nlados}$$
 
-  
+* **Importante:** Al usar el bloque cilindro modificado por el número de aristas, el parámetro que le damos es el radio del polígono regular y no la longitud de la arista (o lado del polígono regular)
+
+  ### Modelado en BlocksCAD
+
+  Se propone como ejercicio su modelado. Al final de la documentación tienes un enlace a una posible solución.
 
 
 
 
-## Actividad 3: "Estrella mudéjar" del número de lados que queramos con hueco 
 
-Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. Para ello tendrás que modificar el código para que reciba el número de lados como un parámetro (léase variable)
+## Actividad 3: "Estrella mudéjar" del número de lados que queramos con hueco. Estrella mudejar paramétrica
+
+Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. Para ello tendrás que modificar el código para que reciba el número de lados como un parámetro (léase variable).
+
+Si hacemos la **diferencia** con otra estrella igual de lado menor obtendremos el contorno de la estrella. Intenta hacerlo de forma paramétrica. Parámetros o variables a utilizar:
+
+* **Número de lados** del polígono regular que genera la estrella
+* **Longitud** del radio del polígono
+* Longitud del radio del polígono que genera el **hueco**
+
+**Ejemplo:**  Estrella de David generada  con triángulos de radios 10 y 8, exterior e interior respectivamente.   
+
+<img src="./img/est_david.png" width="60%">
 
 
-## Actividad 4: "Estrella mudéjar" paramétrica con puntas diferentes
+
+- ### Modelado en BlocksCAD
+
+  Se propone como ejercicio su modelado. Al final de la documentación tienes un enlace a una posible solución.
+
+
+
+
+
+
+## Actividad 4: "Estrella mudéjar" paramétrica con puntas diferentes. Estrella mudejar paramétrica avanzada 
 
 Vamos a añadir un poco de complejidad al programa. En las estrellas anteriores todas las puntas son iguales. Ahora en lugar de que la mitad de las puntas las genere el prisma poligonal girado se pide que sean los generados por un prisma cuadrado con la diagonal superpuesta sobre la arista (el lado del cuadrado que sea 1/3 de la arista).
 
@@ -93,9 +118,38 @@ Como una imagen vale más que mil palabras:
 
 Además quedará más bonita con un hueco en el interior con el grosor que se le pase por parámetro. 
 
-El resultado tiene que ser algo así:
+Se pide 
+
+
+
+El resultado tiene que ser algo así para un polígono generador de 8 lados:
 
 <img src="./img/estpar.png" width="60%">
+
+### Cuestiones previas
+
+* Hemos visto que los prismas de base poligonal distinta del cuadrado se generan a partir del radio del polígono. ¿Exista alguna fórmula general que relacione la longitud del lado con el radio?¿Y alguna relación entre la apotema y  el lado?
+* El cuadrado que genera las puntas, ¿Cuánto hay que trasaladarlo?
+* ¿Cuántos rotaciones hay que hacer del cuadrado para generar todas las puntas?¿Qué ángulo entre ellos?
+
+### Respuestas a las cuestiones previas
+
+* La respuesta a la primera cuestión la encontramos en la trigonometría
+* El cuadrado hay que trasladarlo la apotema del polígon
+* Habrá que hacer tantas puntas como lados y habrá que  rotar  la mitad del ángulo central: $$\frac{180}{nlados}$$
+
+### Modelado en BlocksCAD
+
+Se propone como ejercicio su modelado. Como ayuda se propone la siguiente secuencia de pasos para su construcción:
+
+1. Construye una función que permita calcular el radio de un polígono regular a partir del lado
+2. Construye una función que permita calcular la apotema de un polígono regular a partir del lado
+
+
+
+No obstante, si no lo has conseguido pero quieres ver cómo se puede hacer, al final de la documentación tienes un enlace a una posible solución.
+
+
 
 ## Enlaces
 
