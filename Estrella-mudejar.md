@@ -134,8 +134,10 @@ El resultado tiene que ser algo así para un polígono generador de 8 lados:
 
 ### Respuestas a las cuestiones previas
 
-* La respuesta a la primera cuestión la encontramos en la trigonometría
-* El cuadrado hay que trasladarlo la apotema del polígon
+* La respuesta a la primera cuestión la encontramos en la trigonometría: <img src="./img/semi_angulo_central.gif" width="60%">
+
+* El cuadrado hay que trasladarlo la apotema del polígono
+
 * Habrá que hacer tantas puntas como lados y habrá que  rotar  la mitad del ángulo central: $$\frac{180}{nlados}$$
 
 ### Modelado en BlocksCAD
