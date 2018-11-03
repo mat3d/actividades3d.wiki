@@ -118,9 +118,11 @@ Como una imagen vale más que mil palabras:
 
 Además quedará más bonita con un hueco en el interior con el grosor que se le pase por parámetro. 
 
-Se pide 
+Se pide por tanto modelar una estrella que tenga como parámetros:
 
-
+* **Número de lados**
+* Longitud del **lado**
+* **Grosor** de la estrella: Altura y anchura del contorno. Opcional: Si se quiere se pueden hacer dos parámetros.
 
 El resultado tiene que ser algo así para un polígono generador de 8 lados:
 
