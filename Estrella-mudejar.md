@@ -134,11 +134,27 @@ El resultado tiene que ser algo así para un polígono generador de 8 lados:
 
 ### Respuestas a las cuestiones previas
 
-* La respuesta a la primera cuestión la encontramos en la trigonometría: <img src="./img/semi_angulo_central.gif" width="60%">
+* La respuesta a la primera cuestión la encontramos en la trigonometría: Fíjate en la siguiente animación y los ángulos que aparecen:
+
+  <img src="./img/semi_angulo_central.gif" width="60%">
+
+  * El triángulo formado por el centro del polígono, el  punto medio de un lado y un vértice adyacente es siempre rectángulo. El ángulo correspondiente al centro del polígono es la mitad del ángulo central ($\dfrac{\frac{360}{n_{lados}}}{2}$)
+  * Para un polígono regular de un número de lados determinado (por ejemplo, 5 ), todos los triángulos que construya como en la figura serán semejantes independientemente del tamaño del lado (Tienen dos ángulos iguales, en el ejemplo del pentágono tienen un ángulo recto y otro de 180/5 grados )
+  * Al ser semejantes los lados son proporcionales, o dicho de otra forma, la razón entre lados se mantiene constante y dependen exclusivamente del ángulo que se apoya en el centro del polígono. A esas razones se les llaman razones trigonométricas.. La principales son:
+    * seno = lado opuesto/hipotenusa
+    * coseno = lado contiguo/hipotenusa
+    * tangente = lado opuesto/lado contiguo
+  * Traducidas a elementos del polígono serían:
+    * $\sin{\alpha}=\frac{semilado}{radio}$
+    * $\cos{\alpha}=\frac{apotema}{radio}$
+    * $\tan{\alpha}=\frac{semilado}{apotema}$
+  * Por tanto, conocido el polígono y por tanto el ángulo necesario y el lado del polígono, podemos calcular el radio y la apotema. Veámoslo con un ejemplo, para un pentágono de lado 5:
+    * radio = (5/2)/seno(180/5)
+    * apotema = (5/2)/tan(180/5)
 
 * El cuadrado hay que trasladarlo la apotema del polígono
 
-* Habrá que hacer tantas puntas como lados y habrá que  rotar  la mitad del ángulo central: $$\frac{180}{nlados}$$
+* Habrá que hacer tantas puntas como lados y habrá que rotar  la mitad del ángulo central: $$\frac{180}{nlados}$$
 
 ### Modelado en BlocksCAD
 
