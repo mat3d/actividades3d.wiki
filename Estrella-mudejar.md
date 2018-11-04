@@ -177,6 +177,7 @@ Aquí tienes unas posibles soluciones, pero **no las mires** hasta que lo hayas 
 
 - [Estrella mudéjar sencilla](https://www.blockscad3d.com/community/projects/266387)
 - [Estrella "mudejar" hexagonal](https://www.blockscad3d.com/community/projects/272240)
+- [Estrella "mudéjar" paramétrica sencilla](https://www.blockscad3d.com/editor?project=278006)
 - [Estrella "mudéjar" paramétrica](https://www.blockscad3d.com/community/projects/267149)
 
  
