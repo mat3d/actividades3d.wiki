@@ -170,6 +170,9 @@ Se propone como ejercicio su modelado. Como ayuda se propone la siguiente secuen
 6. Construye la estrella que servirá de hueco
 7. Vacía de la estrella inicial la estrella que sirve de hueco
 
+**Ayuda:**
+
+1. Para el paso 1:
 
 
 No obstante, si no lo has conseguido pero quieres ver cómo se puede hacer, al final de la documentación tienes un enlace a una posible solución.
