@@ -1,6 +1,6 @@
 # Introducción a [BlocksCAD](https://www.blockscad3d.com/)
 
-**BlocksCAD** es un programa para modelar objetos en 3D. En realidad es una interfaz web de su hermana mayor [OpenSCAD](http://www.openscad.org), pero que la hace especialmente sencilla de usar porque está basada en bloques tipo [Scratch](http://scratch.mit.edu). El uso de bloques hace que sea una estupenda herramienta para desarrollar el pensamiento computacional, la capacidad espacial y el modelado en 3D, sin tener demasiados conocimientos de programación.
+**BlocksCAD** es un programa para modelar objetos en 3D. En realidad es una interfaz web de su hermana mayor [OpenSCAD](http://www.openscad.org), pero que la hace especialmente sencilla de usar porque está basada en bloques tipo [Scratch](http://scratch.mit.edu). El uso de bloques hace que sea una estupenda herramienta para desarrollar el pensamiento computacional, la capacidad espacial y el modelado en 3D. Todo ello sin necesidad de tener conocimientos de programación.
 
 La forma más sencilla de trabajar es de manera online a través de su web: [https://www.blockscad3d.com/](https://www.blockscad3d.com/)
 
@@ -14,7 +14,7 @@ El entorno de trabajo de BlocksCAD lo podemos dividir en tres partes:
 2. **Barra de bloques:** Paleta que contiene los bloques que se pueden utilzar en el *área de programa*. Los bloques se arrastran de una zona a otra
 3. **Área de dibujo o renderizado:** Al darle al botón *render*, el programa ejecuta y renderiza el modelo 3D a partir de los bloque que aparezcan en el *área de programa*. Fíjate que el espacio viene dado por las **dimensiones X, Y, Z**. El **plano XY** viene en forma de rejilla, cada **cuadrado es de 10x10 mm²** y cada marca fina representa 1mm reales.
 
-Además, tenemos la típica **Barra de Herramientas** para manejar los archivos, determinar las preferencias del entorno o acceder a la ayuda del programa.
+Además, tenemos la típica **Barra de Herramientas y menús** para manejar los archivos, determinar las preferencias del entorno o acceder a la ayuda del programa.
 
 ## Aprendiendo lo básico
 
@@ -28,7 +28,7 @@ Además, tenemos la típica **Barra de Herramientas** para manejar los archivos,
 
 Son los objetos primitivos que podemos utilizar, y que se pueden transformar con el resto de bloques de los otros grupos:
 
-#### Cubos: Mi primer objeto en ·d
+#### Cubos: Mi primer objeto en 3D
 
 Cuando se aprende un lenguaje de programación como pueda ser este, normalmente, la primera actividad que se propone es una programa muy sencillo que permita al usuario familiarizarse con la herramienta. Antiguamente para los lenguajes de programación tradicionales, un programa típico era hacer que por pantalla apareciera el texto **Hola mundo**. En nuestro caso, lo más sencillo es construir un cubo, por lo que éste va a ser nuestro **Hola mundo** particular.
 
@@ -51,10 +51,10 @@ Observa qué pasa cuando modificas los parámetros:
 
 #### Esferas
 
-Dentro del bloque *Formas 3D*, arrastramos el bloque 
-<img src="./img/bloque_esfera.png" width="30%"> y lo llevamos a la zona del programa.
+Dentro del bloque *Formas 3D* podemos arrastrar el bloque 
+<img src="./img/bloque_esfera.png" width="30%">.
 
-Al renderizar obtendremos una esfera de *10mm* de radio:
+Al renderizarlo obtendremos una esfera de *10mm* de radio:
 
 <img src="./img/esfera10.png" width="40%">
 
@@ -74,7 +74,7 @@ Vamos a ver qué parámetros se pueden modificar:
 - **altura**, altura del cilindro.
 - **centered/not centered**, centrado en el origen de coordenadas o no
 
-Además, BlocksCAD interpreta la base del cilindro como un polígono regular de "muchos" lados. Podemos generar un prisma de base regular modificando ese "muchos" con el bloque  <img src="./img/bloque_aristas.png" width="10%"> que aparece en el  *Transformaciones*. Mira este ejemplo que compara un cilindro con un prisma de base triangular:
+Además, BlocksCAD interpreta la base del cilindro como un polígono regular de "muchos" lados. Podemos generar un prisma de base regular modificando ese "muchos" con el bloque  <img src="./img/bloque_aristas.png" width="10%"> que aparece en *Transformaciones*. Mira este ejemplo que compara un cilindro con un prisma de base triangular:
 
 
 
@@ -131,11 +131,11 @@ Si con la unión lo que hacemos es "pegar" objetos, con la diferencia lo que hac
 | <img src="./img/bloque31.png"> | <img src="./img/ejemplo31.png"> |
 | <img src="./img/bloque32.png"> | <img src="./img/ejemplo32.png"> |
 
-Si has llegado hasta aquí, ya deberías saber lo básico para defenderte.
+Si has llegado hasta aquí, enhorabuena. Ya sabes lo básico para defenderte con BlocksCAD
 
 ## Actividad propuesta
 
-Entrénate con BlocksCASD intentando modelar la siguiente figura, no tiene que ser exactamente igual pero sí parecida:
+Entrénate con BlocksCASD intentando modelar la siguiente figura. No tiene que ser exactamente igual pero sí parecida:
 
 |           Vista 1            |           Vista 2            |
 | :--------------------------: | :--------------------------: |
@@ -146,4 +146,3 @@ Tienes una posible solución en [<https://www.blockscad3d.com/community/projects
 
 
 ## 
-
