@@ -8,7 +8,7 @@ La forma más sencilla de trabajar es de manera online a través de su web a [Bl
 
 El entorno lo podemos dividir en tres partes:
 
-<img src="/home/hp/mi_git/mis_proyectos/tutorial_blockscad/img/zonas_trabajo.png" width="800px">
+<img src="./img/zonas_trabajo.png" width="800px">
 
 1. **Área de Programa:** Conjunto de bloques que reprensentan las instrucciones a ejecutar para "renderizar" el modelo 3D. Se arrastran desde la *barra de bloques* y se van encajando unos con otros para determinar la lógica de ejecución-construccion.
 2. **Barra de bloques:** Paleta que contiene los bloques que se pueden utilzar en el *área de programa*. Los bloques se arrastran de una zona a otra
@@ -37,14 +37,13 @@ Cuando se aprende un lenguaje de programación como pueda ser este, normalmente,
 En primer lugar, vamos a seleccionar la opción *Simple ToolBox* que aparece dentro del menú *options* de la *barra de menús. De esta forma reducimos las opciones de la **Barra de bloques**. Una vez vayamos conociendo el programa ya nos intereserá la parte avanzada.
 
 Dentro del bloque *3D Shapes*, arrastramos el bloque 
-<img src="/home/hp/mi_git/mis_proyectos/tutorial_blockscad/img/bloque_cubo.png" width="40%"> y lo llevamos a la zona del programa.
+<img src="./img/bloque_cubo.png" width="40%"> y lo llevamos a la zona del programa.
 
 Ya tenemos nuestro primer programa con BlocksCAD. Le estamos diciendo que dibuje un cubo, pero no lo vemos aún. Nos falta ejecutar las instrucciones, en los programas de modelado a la ejecución de un programa que contiene un diseño se le llama **renderizado**. Para renderizar, hemos de ir al *área de dibujo o renderizado* y pulsar el botón **Hacer** que se encuentra en la esquina inferior izquierda.
 
 <img src="./img/cube10x10x10c.png" width="40%">
 
 #### Cilindros y esferas
-
 
 
 
