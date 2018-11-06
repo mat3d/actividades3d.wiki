@@ -36,17 +36,80 @@ Cuando se aprende un lenguaje de programación como pueda ser este, normalmente,
 **Procedimiento:**
 En primer lugar, vamos a seleccionar la opción *Simple ToolBox* que aparece dentro del menú *options* de la *barra de menús. De esta forma reducimos las opciones de la **Barra de bloques**. Una vez vayamos conociendo el programa ya nos intereserá la parte avanzada.
 
-Dentro del bloque *3D Shapes*, arrastramos el bloque 
+Dentro del bloque *Formas 3d*, arrastramos el bloque 
 <img src="./img/bloque_cubo.png" width="40%"> y lo llevamos a la zona del programa.
 
 Ya tenemos nuestro primer programa con BlocksCAD. Le estamos diciendo que dibuje un cubo, pero no lo vemos aún. Nos falta ejecutar las instrucciones, en los programas de modelado a la ejecución de un programa que contiene un diseño se le llama **renderizado**. Para renderizar, hemos de ir al *área de dibujo o renderizado* y pulsar el botón **Hacer** que se encuentra en la esquina inferior izquierda.
 
 <img src="./img/cube10x10x10c.png" width="40%">
 
-#### Cilindros y esferas
+Observa qué pasa cuando modificas los parámetros
 
 
 
+#### Esferas
 
+Dentro del bloque *Formas 3D*, arrastramos el bloque 
+<img src="./img/bloque_esfera.png" width="30%"> y lo llevamos a la zona del programa.
+
+Al renderizar obtendremos una esfera de *10mm*:
+
+<img src="./img/esfera10.png" width="40%">
+
+
+
+#### Cilindros y mucho más
+
+Dentro del bloque *Formas 3D*, arrastramos el bloque  <img src="./img/bloque_cilindro.png" width="60%">
+
+
+
+Vamos a ver qué parámetros se pueden modificar:
+
+- **radio1**, es el radio de la base inferior de la figura a modelar
+- **candado**, por defecto aparece cerrado, y esto hace que el parámetro **radio2** herede el valor de **radio1**
+- **radio2**, radio de la base superior de la figura. Cuando coincida con **radio1*** tendremos un cilindro, y cuando no, tendremos un **tronco de cono** o un **cono** si lo ponemos que el radio es cero.
+- **altura**, altura del cilindro.
+- **centered/not centered**, centrado en el origen de coordenadas o no
+
+La modificación del parámetro **radio2** permite modelar troncos de conos  y conos.
+
+Además, BlocksCAD interpreta la base del cilindro como un polígono regular de "muchos" lados. Podemos generar un prisma de base regular modificando ese muchos con el bloque  <img src="./img/bloque_aristas.png" width="10%"> que aparece en el  *Transformaciones*. Mira este ejemplo que compara un cilindro con un prisma de base triangular:
+
+
+
+<img src="./img/cilindro_nlados.png" width="100%">
+
+### Transformaciones
+
+Nos permite desplazar, rotar y escalar los objetos.
+
+#### Traslaciones 
+
+Cuando *renderizamos* una de las primitivas anteriores, éstas aparecen colocadas en el centro de coordenadas. Mediante las traslaciones podemos desplazarlas a cualquirr lugar del espacio usando *vectores de posición*. Para trasladarun objeto tendremos que seguir el siguiente procedimiento: Dentro del bloque *Formas 3D*, arrastramos el bloque 
+<img src="/home/hp/mi_git/mis_proyectos/tutorial_blockscad/img/bloque_traslacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a trasladar.
+
+En este caso, los parámetros **X**, **Y** y **Z**, son las coordenadas del vector de traslación.    
+
+#### Rotaciones
+
+Para rotar un objeto, arrastramos el bloque    <img src="/home/hp/mi_git/mis_proyectos/tutorial_blockscad/img/bloque_rotacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a rotar. En este caso, los parámetros **X**, **Y** y **Z**, son los grados a rotar en los diferentes ejes. 
+
+
+
+### Ops de Conjuntos: Operaciones lógicas 
+
+#### Unión: Pegando objetos
+
+Para unir dos o más objetos tenemos que seleccionar el bloque <img src="./img/bloque_union.png" width="10%">. En el bloque vemos que hay espacio para colocar dos sub-bloques, correspondientes a los objetos que queramos unir. Si queremos unir más de un objeto, pinchado en el símbolo +, podremos añadir espacio para nuevos sub-bloques.
+
+#### Diferencia: Haciendo agujeros
+
+Si con la unión lo que hacemos es "pegar" objetos, con la diferencia lo que hacemos es hacer "agujeros". La forma de trabajar con el bloque es similar a la unión pero, obviamente, con resultados diferentes.
+
+|             Bloque             |           Renderizado           |
+| :----------------------------: | :-----------------------------: |
+| <img src="./img/bloque31.png"> | <img src="./img/ejemplo31.png"> |
+| <img src="./img/bloque32.png"> | <img src="./img/ejemplo32.png"> |
 
 
