@@ -13,7 +13,7 @@ El entorno lo podemos dividir en tres partes:
 1. **Área de Programa:** Conjunto de bloques que reprensentan las instrucciones a ejecutar para "renderizar" el modelo 3D. Se arrastran desde la *barra de bloques* y se van encajando unos con otros para determinar la lógica de ejecución-construccion.
 2. **Barra de bloques:** Paleta que contiene los bloques que se pueden utilzar en el *área de programa*. Los bloques se arrastran de una zona a otra
 
-- **Área de dibujo o renderizado:** Al darle al botón *render*, el programa ejecuta y renderiza el modelo 3D a partir de los bloque que aparezcan en el *área de programa*.
+- **Área de dibujo o renderizado:** Al darle al botón *render*, el programa ejecuta y renderiza el modelo 3D a partir de los bloque que aparezcan en el *área de programa*. Fíjate que el espacio viene dado por las **dimensiones X, Y, Z**. El **plano XY** viene en forma de rejilla, cada **cuadrado es de 10x10 mm²** y cada marca fina representa 1mm reales.
 
 Además, tenemos la típica **Barra de Herramientas** para manejar los archivos, determinar las preferencias del entorno o acceder a la ayuda del programa.
 
@@ -43,7 +43,11 @@ Ya tenemos nuestro primer programa con BlocksCAD. Le estamos diciendo que dibuje
 
 <img src="./img/cube10x10x10c.png" width="40%">
 
-Observa qué pasa cuando modificas los parámetros
+Observa qué pasa cuando modificas los parámetros:
+
+<img src="./img/cubo_bs.gif" width="80%">
+
+
 
 
 
@@ -80,20 +84,37 @@ Además, BlocksCAD interpreta la base del cilindro como un polígono regular de 
 
 <img src="./img/cilindro_nlados.png" width="100%">
 
+**Más ejemplos:**
+
+|             Bloque             |              Renderizado              |
+| :----------------------------: | :-----------------------------------: |
+| <img src="./img/bloque11.png"> | <img src="./img/cilindro5_5_10c.png"> |
+| <img src="./img/bloque12.png"> | <img src="./img/tronco10_5_20nc.png"> |
+| <img src="./img/bloque13.png"> |   <img src="./img/cono10_20nc.png">   |
+
+
+
 ### Transformaciones
 
 Nos permite desplazar, rotar y escalar los objetos.
 
 #### Traslaciones 
 
-Cuando *renderizamos* una de las primitivas anteriores, éstas aparecen colocadas en el centro de coordenadas. Mediante las traslaciones podemos desplazarlas a cualquirr lugar del espacio usando *vectores de posición*. Para trasladarun objeto tendremos que seguir el siguiente procedimiento: Dentro del bloque *Formas 3D*, arrastramos el bloque 
-<img src="/home/hp/mi_git/mis_proyectos/tutorial_blockscad/img/bloque_traslacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a trasladar.
+Cuando *renderizamos* una de las primitivas anteriores, éstas aparecen colocadas en el centro de coordenadas. Mediante las traslaciones podemos desplazarlas a cualquier lugar del espacio usando *vectores de posición*. Para trasladarun objeto tendremos que seguir el siguiente procedimiento: Dentro del bloque *Formas 3D*, arrastramos el bloque 
+<img src="./img/bloque_traslacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a trasladar.
 
 En este caso, los parámetros **X**, **Y** y **Z**, son las coordenadas del vector de traslación.    
 
 #### Rotaciones
 
-Para rotar un objeto, arrastramos el bloque    <img src="/home/hp/mi_git/mis_proyectos/tutorial_blockscad/img/bloque_rotacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a rotar. En este caso, los parámetros **X**, **Y** y **Z**, son los grados a rotar en los diferentes ejes. 
+Para rotar un objeto, arrastramos el bloque    <img src="./img/bloque_rotacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a rotar. En este caso, los parámetros **X**, **Y** y **Z**, son los grados a rotar en los diferentes ejes. 
+
+**Ejemplos:**
+
+| Ejemplo                                                      | Bloque                         |            Renderizado            |
+| :----------------------------------------------------------- | :----------------------------- | :-------------------------------: |
+| Prisma de 10x20x30 centrado y trasladado 30 en la dirección X, 30 en la Y y 40 en la Z | <img src="./img/bloque21.png"> | <img src="./img/traslacion1.png"> |
+| Ejercicio anterior rotado 45º en el eje X                    | <img src="./img/bloque22.png"> |  <img src="./img/rotacion1.png">  |
 
 
 
@@ -112,4 +133,17 @@ Si con la unión lo que hacemos es "pegar" objetos, con la diferencia lo que hac
 | <img src="./img/bloque31.png"> | <img src="./img/ejemplo31.png"> |
 | <img src="./img/bloque32.png"> | <img src="./img/ejemplo32.png"> |
 
+## Actividad propuesta
+
+Entrénate con BlocksCASD intentando modelar la siguiente figura, no tiene que ser exactamente igual pero sí parecida:
+
+|           Vista 1            |           Vista 2            |
+| :--------------------------: | :--------------------------: |
+| <img src="./img/des1_1.png"> | <img src="./img/des1_2.png"> |
+
+Tienes una posible solución en [<https://www.blockscad3d.com/community/projects/82576>](<https://www.blockscad3d.com/community/projects/82576>)
+
+
+
+## 
 
