@@ -161,11 +161,13 @@ El resultado tiene que ser algo así para un polígono generador de 8 lados:
 
 ### Modelado en BlocksCAD
 
-Se propone como ejercicio su modelado. Como ayuda se propone la siguiente secuencia de pasos para su construcción:
+Se propone como ejercicio su modelado. 
+
+Los siguientes pasos te pueden servir de guía:
 
 1. Construye una función que permita **calcular el radio de un polígono** regular a partir del lado
 2. Construye una función que permita **calcular la apotema de un polígono** regular a partir del lado
-3. Construye el **prisma poligonal paramétrico** (número de lados, lados y grosor)
+3. Construye el **prisma poligonal paramétrico** (número de lados, lado y grosor)
 4. Construye el **cuadrado que generará las puntas diferentes**, rótalo y giralo. **Repite el proceso** las veces que necesites
 5. **Unifica en un solo objeto** los construidos en los pasos 3 y 4
 6. Construye la **estrella** que servirá de **hueco**
