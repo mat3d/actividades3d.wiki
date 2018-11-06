@@ -179,7 +179,7 @@ Se propone como ejercicio su modelado. Como ayuda se propone la siguiente secuen
 
    Mira cómo se hace en la siguiente animación:
 
-   <img src="./img/funcion_radio.gif" width="60%">
+   <img src="./img/funcion_radio.gif" width="100%">
 
 2. Para el *paso 4*, la repetición de cuadrado, se hace con un bloque de tipo *contar* que aparece en el menú *secuencias* (En *opciones* has tenido que seleccionar *Colección avanzada de bloques*)
 
