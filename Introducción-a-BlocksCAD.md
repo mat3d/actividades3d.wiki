@@ -1,25 +1,24 @@
 # Introducción a [BlocksCAD](https://www.blockscad3d.com/)
 
-**BlocksCAD** no es más que una interfaz web de  [OpenSCAD](http://www.openscad.org) basada en bloques tipo [Scratch](http://scratch.mit.edu). Evidentemente, solo tiene implementados bloques muy básicos, por lo que la funcionalidad es limitada. Sin embargo, el uso de bloques hace que sea una estupenda herramienta para introducir a los niños en el pensamiento computacional, la capacidad espacial y el modelado en 3D.
+**BlocksCAD** es un programa para modelar objetos en 3D. En realidad es una interfaz web de su hermana mayor [OpenSCAD](http://www.openscad.org), pero que la hace especialmente sencilla de usar porque está basada en bloques tipo [Scratch](http://scratch.mit.edu). El uso de bloques hace que sea una estupenda herramienta para desarrollar el pensamiento computacional, la capacidad espacial y el modelado en 3D, sin tener demasiados conocimientos de programación.
 
-La forma más sencilla de trabajar es de manera online a través de su web a [BlocksCAD](https://www.blockscad3d.com/)
+La forma más sencilla de trabajar es de manera online a través de su web: [https://www.blockscad3d.com/](https://www.blockscad3d.com/)
 
 ## El entorno
 
-El entorno lo podemos dividir en tres partes:
+El entorno de trabajo de BlocksCAD lo podemos dividir en tres partes:
 
 <img src="./img/zonas_trabajo.png" width="800px">
 
 1. **Área de Programa:** Conjunto de bloques que reprensentan las instrucciones a ejecutar para "renderizar" el modelo 3D. Se arrastran desde la *barra de bloques* y se van encajando unos con otros para determinar la lógica de ejecución-construccion.
 2. **Barra de bloques:** Paleta que contiene los bloques que se pueden utilzar en el *área de programa*. Los bloques se arrastran de una zona a otra
-
-- **Área de dibujo o renderizado:** Al darle al botón *render*, el programa ejecuta y renderiza el modelo 3D a partir de los bloque que aparezcan en el *área de programa*. Fíjate que el espacio viene dado por las **dimensiones X, Y, Z**. El **plano XY** viene en forma de rejilla, cada **cuadrado es de 10x10 mm²** y cada marca fina representa 1mm reales.
+3. **Área de dibujo o renderizado:** Al darle al botón *render*, el programa ejecuta y renderiza el modelo 3D a partir de los bloque que aparezcan en el *área de programa*. Fíjate que el espacio viene dado por las **dimensiones X, Y, Z**. El **plano XY** viene en forma de rejilla, cada **cuadrado es de 10x10 mm²** y cada marca fina representa 1mm reales.
 
 Además, tenemos la típica **Barra de Herramientas** para manejar los archivos, determinar las preferencias del entorno o acceder a la ayuda del programa.
 
 ## Aprendiendo lo básico
 
-**Nota:** Se recomienda, sobre todo al principio, selecciónar en la **Barra de Herramientas** que solo aparezcans las funciones básicas: *Colección simple de bloques*
+**Nota:** Se recomienda, sobre todo al principio, selecciónar en la **Barra de Herramientas** que solo aparezcan las funciones básicas: *Opciones - Colección simple de bloques*
 
 <img src="./img/bloques_simples.png" width="20%">
 
@@ -29,17 +28,16 @@ Además, tenemos la típica **Barra de Herramientas** para manejar los archivos,
 
 Son los objetos primitivos que podemos utilizar, y que se pueden transformar con el resto de bloques de los otros grupos:
 
-#### Cubos: Cubo "Hola Mundo"
+#### Cubos: Mi primer objeto en ·d
 
 Cuando se aprende un lenguaje de programación como pueda ser este, normalmente, la primera actividad que se propone es una programa muy sencillo que permita al usuario familiarizarse con la herramienta. Antiguamente para los lenguajes de programación tradicionales, un programa típico era hacer que por pantalla apareciera el texto **Hola mundo**. En nuestro caso, lo más sencillo es construir un cubo, por lo que éste va a ser nuestro **Hola mundo** particular.
 
 **Procedimiento:**
-En primer lugar, vamos a seleccionar la opción *Simple ToolBox* que aparece dentro del menú *options* de la *barra de menús. De esta forma reducimos las opciones de la **Barra de bloques**. Una vez vayamos conociendo el programa ya nos intereserá la parte avanzada.
 
 Dentro del bloque *Formas 3d*, arrastramos el bloque 
 <img src="./img/bloque_cubo.png" width="40%"> y lo llevamos a la zona del programa.
 
-Ya tenemos nuestro primer programa con BlocksCAD. Le estamos diciendo que dibuje un cubo, pero no lo vemos aún. Nos falta ejecutar las instrucciones, en los programas de modelado a la ejecución de un programa que contiene un diseño se le llama **renderizado**. Para renderizar, hemos de ir al *área de dibujo o renderizado* y pulsar el botón **Hacer** que se encuentra en la esquina inferior izquierda.
+Ya tenemos nuestro primer programa con BlocksCAD. Le estamos diciendo que modele un cubo, pero no lo vemos aún. Nos falta ejecutar la instrucción para que lo genere. En los programas de modelado a la ejecución de un programa que contiene un diseño se le llama **renderizado**. Para renderizar, hemos de ir al *área de dibujo o renderizado* y pulsar el botón **Hacer** que se encuentra en la esquina inferior izquierda. El resultado será algo parecido a esto:
 
 <img src="./img/cube10x10x10c.png" width="40%">
 
@@ -56,7 +54,7 @@ Observa qué pasa cuando modificas los parámetros:
 Dentro del bloque *Formas 3D*, arrastramos el bloque 
 <img src="./img/bloque_esfera.png" width="30%"> y lo llevamos a la zona del programa.
 
-Al renderizar obtendremos una esfera de *10mm*:
+Al renderizar obtendremos una esfera de *10mm* de radio:
 
 <img src="./img/esfera10.png" width="40%">
 
@@ -64,7 +62,7 @@ Al renderizar obtendremos una esfera de *10mm*:
 
 #### Cilindros y mucho más
 
-Dentro del bloque *Formas 3D*, arrastramos el bloque  <img src="./img/bloque_cilindro.png" width="60%">
+Dentro del bloque *Formas 3D*, tenemos el bloque  <img src="./img/bloque_cilindro.png" width="60%">
 
 
 
@@ -72,13 +70,11 @@ Vamos a ver qué parámetros se pueden modificar:
 
 - **radio1**, es el radio de la base inferior de la figura a modelar
 - **candado**, por defecto aparece cerrado, y esto hace que el parámetro **radio2** herede el valor de **radio1**
-- **radio2**, radio de la base superior de la figura. Cuando coincida con **radio1*** tendremos un cilindro, y cuando no, tendremos un **tronco de cono** o un **cono** si lo ponemos que el radio es cero.
+- **radio2**, radio de la base superior de la figura. Cuando coincida con **radio1** tendremos un cilindro, y cuando no, tendremos un **tronco de cono** o un **cono** si ponemos que el radio es cero.
 - **altura**, altura del cilindro.
 - **centered/not centered**, centrado en el origen de coordenadas o no
 
-La modificación del parámetro **radio2** permite modelar troncos de conos  y conos.
-
-Además, BlocksCAD interpreta la base del cilindro como un polígono regular de "muchos" lados. Podemos generar un prisma de base regular modificando ese muchos con el bloque  <img src="./img/bloque_aristas.png" width="10%"> que aparece en el  *Transformaciones*. Mira este ejemplo que compara un cilindro con un prisma de base triangular:
+Además, BlocksCAD interpreta la base del cilindro como un polígono regular de "muchos" lados. Podemos generar un prisma de base regular modificando ese "muchos" con el bloque  <img src="./img/bloque_aristas.png" width="10%"> que aparece en el  *Transformaciones*. Mira este ejemplo que compara un cilindro con un prisma de base triangular:
 
 
 
@@ -128,10 +124,14 @@ Para unir dos o más objetos tenemos que seleccionar el bloque <img src="./img/b
 
 Si con la unión lo que hacemos es "pegar" objetos, con la diferencia lo que hacemos es hacer "agujeros". La forma de trabajar con el bloque es similar a la unión pero, obviamente, con resultados diferentes.
 
+**Ejemplos:**
+
 |             Bloque             |           Renderizado           |
 | :----------------------------: | :-----------------------------: |
 | <img src="./img/bloque31.png"> | <img src="./img/ejemplo31.png"> |
 | <img src="./img/bloque32.png"> | <img src="./img/ejemplo32.png"> |
+
+Si has llegado hasta aquí, ya deberías saber lo básico para defenderte.
 
 ## Actividad propuesta
 
