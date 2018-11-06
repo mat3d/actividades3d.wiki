@@ -164,7 +164,7 @@ Se propone como ejercicio su modelado. Como ayuda se propone la siguiente secuen
 
 1. Construye una función que permita calcular el radio de un polígono regular a partir del lado
 2. Construye una función que permita calcular la apotema de un polígono regular a partir del lado
-3. Cosntruye el prisma poligonal paramétrico (número de lados, lados y grosor)
+3. Construye el prisma poligonal paramétrico (número de lados, lados y grosor)
 4. Construye el cuadrado que generará las puntas diferentes, rótalo y giralo. Repite el proceso las veces que necesites
 5. Unifica en un solo objeto los construidos en los pasos 3 y 4
 6. Construye la estrella que servirá de hueco
@@ -172,7 +172,8 @@ Se propone como ejercicio su modelado. Como ayuda se propone la siguiente secuen
 
 **Ayuda:**
 
-1. Para el ==paso 1==
+1. Para el *paso 1* puedes fijarte en los siguientes bloques:
+2. Para el *paso 4*, la repetición de cuadrado, se hace con un bloque de tipo *contar* que aparece en el menú *secuencias* (En *opciones* has tenido que seleccionar *Colección avanzada de bloques*)
 
 
 No obstante, si no lo has conseguido pero quieres ver cómo se puede hacer, al final de la documentación tienes un enlace a una posible solución.
