@@ -18,7 +18,7 @@ Desde un punto de vista matemático, su modelado en 3d nos va a permitir trabaja
 
 ## Actividad inicial guiada: Estrella mudéjar sencilla
 
-Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas cuadrados de dimensiones 10x10x5 (eje_x, eje_y, eje_z o en cristiano, ancho x largo x alto):
+Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas cuadrados de dimensiones 10x10x5 (eje_x, eje_y, eje_z o para entendernos, ancho por largo por alto):
 
 ### Unas preguntas de teoría
 
@@ -30,9 +30,9 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 * La apotema es la mitad del lado. <img src="./img/apotema_cuadrado.png" width="80%">
 
-* Sí, siempre va a haber relación. La respuesta  está en la semejanza de triángulos rectángulos y nos permitirá calcular bien el radio, la apotema o el lado del polígono regular siempre que nos den uno de ellos. 
+* Sí, siempre va a haber relación. La respuesta  está en la **semejanza de triángulos rectángulos** y nos permitirá calcular bien el radio, la apotema o el lado del polígono regular siempre que nos den uno de ellos. 
 
-* Las razones trigonométricas de un ángulo agudo expresan la razón (relación) que hay entre los lados de cualquier triángulo rectángulo determinado por dicho ángulo (independientemente de la longitud de cualquiera de sus lados) :
+* Las **razones trigonométricas** de un ángulo agudo expresan la razón (relación) que hay entre los lados de cualquier triángulo rectángulo determinado por dicho ángulo (independientemente de la longitud de cualquiera de sus lados) :
 
   ​    
 
@@ -54,8 +54,8 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 ### Cuestiones previas: 
 
-* ¿Hacía qué objeto tiende un polígono regular cuando aumentamos el número de lados al polígono?
-* ¿Cuánto tiene que girar el prisma hexágonal superpuesto para generar las puntas en mitad de las aristas del prisma original?¿Puedes dar una fórmula general que vaya en función del número de lados y que por tanto sirva para el cuadrado o el hexaǵono?
+* ¿Hacia qué objeto tiende un polígono regular cuando aumentamos el **número de lados** al polígono?
+* ¿Cuánto tiene que girar el prisma hexágonal superpuesto para generar las puntas en mitad de las aristas del prisma original?¿Puedes dar una **fórmula general** que vaya en función del número de lados y que por tanto sirva para el cuadrado o el hexaǵono?
 
 ### Consideraciones a las cuestiones
 
@@ -82,9 +82,9 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 
 
-## Actividad 3: "Estrella mudéjar" del número de lados que queramos con hueco. Estrella mudejar paramétrica
+## Actividad 3: "Estrella mudéjar" del número de lados que queramos con hueco. Estrella mudéjar paramétrica
 
-Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un polígono del número de lados cualquiera  y del tamaño de lado que se quiera. Para ello tendrás que modificar el código para que reciba el número de lados como un parámetro (léase variable).
+Con el esfuerzo que ha costado modelarla estaría bien que en lugar de que se generara a partir de un hexágono lo haga de un **polígono del número de lados cualquiera**  y del tamaño de lado que se quiera. Para ello tendrás que modificar el código para que reciba el número de lados como un parámetro (léase variable).
 
 Si hacemos la **diferencia** con otra estrella igual de lado menor obtendremos el contorno de la estrella. Intenta hacerlo de forma paramétrica. Parámetros o variables a utilizar:
 
@@ -109,7 +109,7 @@ Si hacemos la **diferencia** con otra estrella igual de lado menor obtendremos e
 
 ## Actividad 4: "Estrella mudéjar" paramétrica con puntas diferentes. Estrella mudejar paramétrica avanzada 
 
-Vamos a añadir un poco de complejidad al programa. En las estrellas anteriores todas las puntas son iguales. Ahora en lugar de que la mitad de las puntas las genere el prisma poligonal girado se pide que sean **los generados por un prisma cuadrado** con la diagonal superpuesta sobre la arista (el lado del cuadrado que sea **1/3 de la arista**).
+Vamos a añadir un poco de complejidad al programa. En las estrellas anteriores todas las puntas son iguales. Ahora en lugar de que la mitad de las puntas las genere el prisma poligonal girado se pide que sean **los generados por un prisma cuadrado** con la diagonal superpuesta sobre la arista (el lado del cuadrado se pide que sea **1/3 de la arista**).
 
 Como una imagen vale más que mil palabras:
 
