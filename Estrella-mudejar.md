@@ -23,18 +23,19 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 ### Unas preguntas de teoría
 
 * ¿Cuánto mide **la apotema de la base cuadrada**?¿Tiene alguna relación con el lado del cuadrado?¿Y si el cuadrado tuviera un lado diferente, la relación se mantendría?
-* ¿Crees que para otros polígonos regulares va a seguir existiendo una relación entre el lado y el apotema?
-* ¿Sabes algo de **trigonometría**? En caso afirmativo, las preguntas anteriores deberían resultarte sencillas. En caso contrario, no te preocupes la parte teórica la facilitaremos para que puedas hacer el modelado si te ves desbordado.
+* ¿Crees que para otros polígonos regulares va a seguir existiendo una **relación entre el lado y la apotema**?
+* ¿Sabes algo de **trigonometría**? En caso afirmativo, las preguntas anteriores deberían resultarte sencillas. En caso contrario, **no te preocupes** la parte teórica la facilitaremos para que puedas hacer el modelado si te ves desbordado.
 
 ### Respuestas a las preguntas
 
-* La apotema es la mitad del lado. <img src="./img/apotema_cuadrado.png" width="80%">
+* La **apotema** es la mitad del lado. <img src="./img/apotema_cuadrado.png" width="80%">
 
-* Sí, siempre va a haber relación. La respuesta  está en la **semejanza de triángulos rectángulos** y nos permitirá calcular bien el radio, la apotema o el lado del polígono regular siempre que nos den uno de ellos. 
+* Sí, siempre va a haber relación. La respuesta  está en la **semejanza de triángulos rectángulos** y **la trigonometría**. Esto nos permitirá calcular bien el radio, la apotema o el lado del polígono regular siempre que nos den uno de ellos. 
 
-* Las **razones trigonométricas** de un ángulo agudo expresan la razón (relación) que hay entre los lados de cualquier triángulo rectángulo determinado por dicho ángulo (independientemente de la longitud de cualquiera de sus lados) :
+
 
   ​    
+
 
 ### Modelado en BlocksCAD
 
@@ -59,20 +60,20 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 ### Consideraciones a las cuestiones
 
-* Al aumentar el número de lados, el polígono se va acercando a un círculo como se puede ver en la siguiente animación:
+* Al aumentar el número de lados, el polígono se va acercando a un **círculo** como se puede ver en la siguiente animación:
 
 
 
   <img src="./img/lim_circulo.gif" width="60%">
 
-* BlocksCAD interpreta los cilindros de esta manera, como un prisma de base regular con un número de lados elevado. 
+* BlocksCAD interpreta los **cilindros** de esta manera, **como un prisma de base regular con un número de lados elevado**. 
 
 * Podemos generar un prisma de base regular modificando el número de lados asociado a un cilindro con el bloque <img src="./img/bloque_aristas.png" width="10%">:
   <img src="./img/cilindro_nlados.png" width="100%">
 
-* La rotación que hay que hacer es la mitad del ángulo central: $$\frac{180}{nlados}$$
+* La **rotación** que hay que hacer es la mitad del ángulo central: $$\frac{180}{nlados}$$
 
-* **Importante:** Al usar el bloque cilindro modificado por el número de aristas, el parámetro que le damos es el radio del polígono regular y no la longitud de la arista (o lado del polígono regular)
+* **Importante:** Al usar el bloque cilindro modificado por el número de aristas, **el parámetro que le damos es el radio del polígono regular** y no la longitud de la arista (o lado del polígono regular)
 
   ### Modelado en BlocksCAD
 

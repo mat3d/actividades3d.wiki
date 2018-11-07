@@ -82,11 +82,11 @@ Además, BlocksCAD interpreta la base del cilindro como un polígono regular de 
 
 **Más ejemplos:**
 
-|             Bloque             |              Renderizado              |
-| :----------------------------: | :-----------------------------------: |
-| <img src="./img/bloque11.png"> | <img src="./img/cilindro5_5_10c.png"> |
-| <img src="./img/bloque12.png"> | <img src="./img/tronco10_5_20nc.png"> |
-| <img src="./img/bloque13.png"> |   <img src="./img/cono10_20nc.png">   |
+|                  Bloque                   |                   Renderizado                   |
+| :---------------------------------------: | :---------------------------------------------: |
+| <img src="./img/bloque11.png" width=100%> | <img src="./img/cilindro5_5_10c.png" width=60%> |
+|      <img src="./img/bloque12.png">       | <img src="./img/tronco10_5_20nc.png" width=60%> |
+|      <img src="./img/bloque13.png">       |   <img src="./img/cono10_20nc.png" width=60%>   |
 
 
 
@@ -96,7 +96,7 @@ Nos permite desplazar, rotar y escalar los objetos.
 
 #### Traslaciones 
 
-Cuando *renderizamos* una de las primitivas anteriores, éstas aparecen colocadas en el centro de coordenadas. Mediante las traslaciones podemos desplazarlas a cualquier lugar del espacio usando *vectores de posición*. Para trasladarun objeto tendremos que seguir el siguiente procedimiento: Dentro del bloque *Formas 3D*, arrastramos el bloque 
+Cuando *renderizamos* una de las primitivas anteriores, éstas aparecen colocadas en el centro de coordenadas. Mediante las traslaciones podemos desplazarlas a cualquier lugar del espacio usando *vectores de posición*. Para trasladar un objeto tendremos que seguir el siguiente procedimiento: Dentro del bloque *Formas 3D*, arrastramos el bloque 
 <img src="./img/bloque_traslacion.png" width="30%"> y lo llevamos a la zona del programa. Una vez ahí, colocamos dentro, arrastrando, los bloques correspondientes al objeto a trasladar.
 
 En este caso, los parámetros **X**, **Y** y **Z**, son las coordenadas del vector de traslación.    
