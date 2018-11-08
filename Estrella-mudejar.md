@@ -132,33 +132,38 @@ El resultado tiene que ser algo así para un polígono generador de 8 lados:
 ### Cuestiones previas  
 
 
-* Hemos visto que los prismas de base poligonal distinta del cuadrado se generan a partir del radio del polígono. ¿Exista alguna fórmula general que relacione la longitud del lado con el radio?¿Y alguna relación entre la apotema y  el lado?
-* El cuadrado que genera las puntas, ¿Cuánto hay que trasaladarlo?
-* ¿Cuántos rotaciones hay que hacer del cuadrado para generar todas las puntas?¿Qué ángulo entre ellos?
+* Hemos visto que los prismas de base poligonal distinta del cuadrado se generan a partir del radio del polígono. ¿Existe alguna **fórmula general** que **relacione** la longitud del **lado** con el **radio**?¿Y alguna relación entre la **apotema** y  el **lado**?
+* El cuadrado que genera las puntas, **¿Cuánto hay que trasaladarlo?**
+* ¿Cuántas **rotaciones** hay que hacer del cuadrado para generar todas las puntas?¿Qué ángulo entre ellos?
 
 ### Respuestas a las cuestiones previas
 
-* La respuesta a la primera cuestión la encontramos en la trigonometría: Fíjate en la siguiente animación y los ángulos que aparecen:
+* La respuesta a la primera cuestión la encontramos en la **trigonometría**: Fíjate en la siguiente animación y los ángulos que aparecen:
 
   <img src="./img/semi_angulo_central.gif" width="60%">
 
-  * El triángulo formado por el centro del polígono, el  punto medio de un lado y un vértice adyacente es **siempre rectángulo**. El ángulo correspondiente al centro del polígono es **la mitad del ángulo central**: $$\alpha=\dfrac{\frac{360}{n_{lados}}}{2}$$
-  * Para un polígono regular de un número de lados determinado (por ejemplo, 5 ), todos los triángulos que construya como en la figura serán semejantes independientemente del tamaño del lado (Tienen dos ángulos iguales, en el ejemplo del pentágono tienen un ángulo recto y otro de 180/5 grados )
-  * Al ser semejantes los lados son proporcionales, o dicho de otra forma, la razón entre lados se mantiene constante y dependen exclusivamente del ángulo que se apoya en el centro del polígono. A esas razones se les llaman razones trigonométricas. La principales son:
-    * **seno** = lado opuesto/hipotenusa
-    * **coseno** = lado contiguo/hipotenusa
-    * **tangente** = lado opuesto/lado contiguo
-  * Traducidas a elementos del polígono serían:
-    * $\sin{\alpha}=\frac{semilado}{radio}$
-    * $\cos{\alpha}=\frac{apotema}{radio}$
-    * $\tan{\alpha}=\frac{semilado}{apotema}$
-  * Por tanto, conocido el polígono y por tanto el ángulo necesario y el lado del polígono, podemos calcular el radio y la apotema. Veámoslo con un ejemplo, para un pentágono de lado 5:
-    * **radio = (5/2)/seno(180/5)**
-    * **apotema = (5/2)/tan(180/5)**
+  * El **triángulo** formado por el centro del polígono, el  punto medio de un lado y un vértice adyacente es **siempre rectángulo**. El ángulo correspondiente al centro del polígono es **la mitad del ángulo central**: $$\alpha=\dfrac{\frac{360}{n_{lados}}}{2}$$
 
-* El cuadrado hay que trasladarlo la apotema del polígono
+  * **Fijado el número de lados** del polígono regular, aunque varíe el tamaño del lado, los triángulos que salgan serán semejantes. **Al ser semejantes los lados son proporcionales**, o dicho de otra forma, **la razón entre lados se mantiene constante y dependen exclusivamente del ángulo** que se apoya en el centro del polígono: Son las **razones trigonométricas**. La principales son:
 
-* Habrá que hacer tantas puntas como lados y habrá que rotar la mitad del ángulo central: $$\alpha=\frac{180}{nlados}$$
+    | Razón trigonométrica                        | Aplicación en el polígono regular       |
+    | ------------------------------------------- | --------------------------------------- |
+    | **seno** = lado opuesto / hipotenusa        | $\sin{\alpha}=\frac{semilado}{radio}$   |
+    | **coseno** = lado contiguo / hipotenusa     | $\cos{\alpha}=\frac{apotema}{radio}$    |
+    | **tangente** = lado opuesto / lado contiguo | $\tan{\alpha}=\frac{semilado}{apotema}$ |
+
+* El cuadrado hay que trasladarlo **la apotema del polígono**
+* Habrá que hacer **tantas puntas como lados** y habrá que **rotar la mitad del ángulo central**: $$\alpha=\frac{180}{nlados}$$
+
+**Ejemplo de aplicación:** Determina el radio y la apotema para un **pentágono regular de lado 6**:
+
+<img src="./img/pent.png" width="30%">
+
+
+* **radio = (6/2)/seno(180/5)**
+* **apotema = (6/2)/tan(180/5)**
+
+
 
 ### Modelado en BlocksCAD
 
