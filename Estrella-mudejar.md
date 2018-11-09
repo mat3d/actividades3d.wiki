@@ -53,7 +53,7 @@ Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se prop
 
 <img src="./img/est_hex.png" width="60%">
 
-### Cuestiones previas: 
+### Cuestiones previas 
 
 * ¿Hacia qué objeto tiende un polígono regular cuando aumentamos el **número de lados** al polígono?
 * ¿Cuánto tiene que girar el prisma hexágonal superpuesto para generar las puntas en mitad de las aristas del prisma original?¿Puedes dar una **fórmula general** que vaya en función del número de lados y que por tanto sirva para el cuadrado o el hexaǵono?

@@ -1,3 +1,7 @@
+[TOC]
+
+
+
 # Introducción a [BlocksCAD](https://www.blockscad3d.com/)
 
 **BlocksCAD** es un programa para modelar objetos en 3D. En realidad es una interfaz web de su hermana mayor [OpenSCAD](http://www.openscad.org), pero que la hace especialmente sencilla de usar porque está basada en bloques tipo [Scratch](http://scratch.mit.edu). El uso de bloques hace que sea una estupenda herramienta para desarrollar el pensamiento computacional, la capacidad espacial y el modelado en 3D. Todo ello sin necesidad de tener conocimientos de programación.
