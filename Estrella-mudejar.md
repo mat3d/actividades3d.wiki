@@ -49,14 +49,14 @@ Para empezar, vamos a realizar **una sencilla estrella mudejar** con dos prismas
 
 ## Actividad 2: "Estrella mudéjar" sobre un hexágono regular
 
-Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se propone realizar una especie de estrella mudejar modificada a partir de un hexágono regular de radio y altura que quieras. La figura a modelar debería quedar algo así:
+Vale, la actividad anterior era muy sencilla y además era guiada. Ahora se propone realizar una especie de estrella mudéjar modificada a partir de un hexágono regular de radio y altura que quieras. La figura a modelar debería quedar algo así:
 
 <img src="./img/est_hex.png" width="60%">
 
 ### Cuestiones previas 
 
 * ¿Hacia qué objeto tiende un polígono regular cuando aumentamos el **número de lados** al polígono?
-* ¿Cuánto tiene que girar el prisma hexágonal superpuesto para generar las puntas en mitad de las aristas del prisma original?¿Puedes dar una **fórmula general** que vaya en función del número de lados y que por tanto sirva para el cuadrado o el hexaǵono?
+* ¿Cuánto tiene que girar el prisma hexagonal  superpuesto para generar las puntas en mitad de las aristas del prisma original?¿Puedes dar una **fórmula general** que vaya en función del número de lados y que por tanto sirva para el cuadrado o el hexágono?
 
 ### Consideraciones a las cuestiones
 
@@ -133,12 +133,12 @@ El resultado tiene que ser algo así para un polígono generador de 8 lados:
 
 
 * Hemos visto que los prismas de base poligonal distinta del cuadrado se generan a partir del radio del polígono. ¿Existe alguna **fórmula general** que **relacione** la longitud del **lado** con el **radio**?¿Y alguna relación entre la **apotema** y  el **lado**?
-* El cuadrado que genera las puntas, **¿Cuánto hay que trasaladarlo?**
+* El cuadrado que genera las puntas, **¿Cuánto hay que trasaladarla?**
 * ¿Cuántas **rotaciones** hay que hacer del cuadrado para generar todas las puntas?¿Qué ángulo entre ellos?
 
 ### Respuestas a las cuestiones previas
 
-* La respuesta a la primera cuestión la encontramos en la **trigonometría**: Fíjate en la siguiente animación y los ángulos que aparecen:
+* La respuesta a la primera cuestión la encontramos en la **trigonometría**: fíjate en la siguiente animación y los ángulos que aparecen:
 
   <img src="./img/semi_angulo_central.gif" width="60%">
 
