@@ -149,4 +149,8 @@ Tienes una posible solución en [<https://www.blockscad3d.com/community/projects
 
 
 
-## 
+## Actividad propuesta
+
+Modela un spinner de dos ramas con tres agujeros para cilindros de radio 11mm y 7 mm de altura. Tienes que conseguir algo parecido a:
+
+<img src="./img/spinner.png">
